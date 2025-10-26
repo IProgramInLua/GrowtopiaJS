@@ -1,0 +1,2 @@
+# GrowtopiaJS
+Growtopia RESTful API.
